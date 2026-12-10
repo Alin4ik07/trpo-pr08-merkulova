@@ -1,0 +1,108 @@
+/* Фильтры и карточка товара (ПР №8) */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: flex-end;
+    background: #f3f4f6;
+    padding: 16px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.filter-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.filter-group select {
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #ffffff;
+    font-size: 0.95rem;
+}
+
+.btn {
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.btn-secondary {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.btn-secondary:hover {
+    background: #d1d5db;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    text-align: center;
+    margin-top: 8px;
+}
+
+.btn-outline:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.results-count {
+    color: #4b5563;
+    margin-bottom: 12px;
+}
+
+.product-link {
+    text-decoration: none;
+    color: #111827;
+}
+
+.product-link:hover {
+    color: #2563eb;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f9fafb;
+    border-radius: 10px;
+    border: 1px dashed #d1d5db;
+}
+
+.breadcrumbs {
+    margin-bottom: 20px;
+}
+
+.breadcrumbs a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.detail-price {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 16px 0 8px;
+    color: #111827;
+}
+
+.detail-meta {
+    margin: 20px 0;
+    padding: 16px;
+    background: #f9fafb;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
